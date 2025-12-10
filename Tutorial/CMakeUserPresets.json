@@ -1,0 +1,220 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "Qt-Debug",
+      "inherits": "Qt-Default",
+      "binaryDir": "${sourceDir}/out/build/debug",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_CXX_FLAGS": "-DQT_QML_DEBUG"
+      },
+      "environment": {
+        "QML_DEBUG_ARGS": "-qmljsdebugger=file:{efc7ba6e-2046-4fce-ab49-120a05641e63},block"
+      }
+    },
+    {
+      "name": "Qt-Release",
+      "inherits": "Qt-Default",
+      "binaryDir": "${sourceDir}/out/build/release",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    },
+    {
+      "hidden": true,
+      "name": "Qt-Default",
+      "inherits": "3rdparty-vc14-64_qt5.11.2-vc14-64",
+      "vendor": {
+        "qt-project.org/Default": {
+          "checksum": "ql99mwN3jkB72snA+5zCmo1HfHE="
+        }
+      }
+    },
+    {
+      "hidden": true,
+      "name": "3rdparty-vc14-64_qt5.11.2-vc14-64",
+      "inherits": "Qt",
+      "environment": {
+        "QTDIR": "C:/Users/11958/Desktop/waveriderGUI_OCCT-main/occt-main/occt-main/3rdparty-vc14-64/3rdparty-vc14-64/qt5.11.2-vc14-64"
+      },
+      "architecture": {
+        "strategy": "external",
+        "value": "x64"
+      },
+      "generator": "Ninja",
+      "vendor": {
+        "qt-project.org/Version": {
+          "checksum": "pKKC+m14UiBtnnIwJA+9nC9pnX8="
+        }
+      }
+    },
+    {
+      "hidden": true,
+      "name": "5.11.2_msvc2015",
+      "inherits": "Qt",
+      "environment": {
+        "QTDIR": "D:/Applications/Qt/Qt5.11.2/5.11.2/msvc2015"
+      },
+      "architecture": {
+        "strategy": "external",
+        "value": "x86"
+      },
+      "generator": "Ninja",
+      "vendor": {
+        "qt-project.org/Version": {
+          "checksum": "Da8MS9/hbUFfj+kNUlSJDg4hhxI="
+        }
+      }
+    },
+    {
+      "hidden": true,
+      "name": "5.11.2_msvc2015_64",
+      "inherits": "Qt",
+      "environment": {
+        "QTDIR": "D:/Applications/Qt/Qt5.11.2/5.11.2/msvc2015_64"
+      },
+      "architecture": {
+        "strategy": "external",
+        "value": "x64"
+      },
+      "generator": "Ninja",
+      "vendor": {
+        "qt-project.org/Version": {
+          "checksum": "fsem4L0Xr2Y4ZFGsVjyFWaAc0kM="
+        }
+      }
+    },
+    {
+      "hidden": true,
+      "name": "5.11.2_msvc2017_64",
+      "inherits": "Qt",
+      "environment": {
+        "QTDIR": "D:/Applications/Qt/Qt5.11.2/5.11.2/msvc2017_64"
+      },
+      "architecture": {
+        "strategy": "external",
+        "value": "x64"
+      },
+      "generator": "Ninja",
+      "vendor": {
+        "qt-project.org/Version": {
+          "checksum": "dt67HS0qSjAz4VPjFs1NQihZtOs="
+        }
+      }
+    },
+    {
+      "hidden": true,
+      "name": "5.11.2_winrt_armv7_msvc2015",
+      "inherits": "Qt",
+      "environment": {
+        "QTDIR": "D:/Applications/Qt/Qt5.11.2/5.11.2/winrt_armv7_msvc2015"
+      },
+      "architecture": {
+        "strategy": "external",
+        "value": "x86"
+      },
+      "generator": "Ninja",
+      "vendor": {
+        "qt-project.org/Version": {
+          "checksum": "8Fzs5v1CfpNdje2jStb4/y9NbdA="
+        }
+      }
+    },
+    {
+      "hidden": true,
+      "name": "5.11.2_winrt_armv7_msvc2017",
+      "inherits": "Qt",
+      "environment": {
+        "QTDIR": "D:/Applications/Qt/Qt5.11.2/5.11.2/winrt_armv7_msvc2017"
+      },
+      "architecture": {
+        "strategy": "external",
+        "value": "x86"
+      },
+      "generator": "Ninja",
+      "vendor": {
+        "qt-project.org/Version": {
+          "checksum": "Vt755kZgq5PDhuOjdR6V3PQsaBg="
+        }
+      }
+    },
+    {
+      "hidden": true,
+      "name": "5.11.2_winrt_x64_msvc2015",
+      "inherits": "Qt",
+      "environment": {
+        "QTDIR": "D:/Applications/Qt/Qt5.11.2/5.11.2/winrt_x64_msvc2015"
+      },
+      "architecture": {
+        "strategy": "external",
+        "value": "x64"
+      },
+      "generator": "Ninja",
+      "vendor": {
+        "qt-project.org/Version": {
+          "checksum": "tRDNs0ilOzePJxPeKPFcj2f/pp8="
+        }
+      }
+    },
+    {
+      "hidden": true,
+      "name": "5.11.2_winrt_x64_msvc2017",
+      "inherits": "Qt",
+      "environment": {
+        "QTDIR": "D:/Applications/Qt/Qt5.11.2/5.11.2/winrt_x64_msvc2017"
+      },
+      "architecture": {
+        "strategy": "external",
+        "value": "x64"
+      },
+      "generator": "Ninja",
+      "vendor": {
+        "qt-project.org/Version": {
+          "checksum": "4DtHGF1z9Zl6S9GuFNDuEO830QM="
+        }
+      }
+    },
+    {
+      "hidden": true,
+      "name": "5.11.2_winrt_x86_msvc2015",
+      "inherits": "Qt",
+      "environment": {
+        "QTDIR": "D:/Applications/Qt/Qt5.11.2/5.11.2/winrt_x86_msvc2015"
+      },
+      "architecture": {
+        "strategy": "external",
+        "value": "x86"
+      },
+      "generator": "Ninja",
+      "vendor": {
+        "qt-project.org/Version": {
+          "checksum": "qf588RJQ2mhpoCyV8UTNqBKgQzI="
+        }
+      }
+    },
+    {
+      "hidden": true,
+      "name": "5.11.2_winrt_x86_msvc2017",
+      "inherits": "Qt",
+      "environment": {
+        "QTDIR": "D:/Applications/Qt/Qt5.11.2/5.11.2/winrt_x86_msvc2017"
+      },
+      "architecture": {
+        "strategy": "external",
+        "value": "x86"
+      },
+      "generator": "Ninja",
+      "vendor": {
+        "qt-project.org/Version": {
+          "checksum": "tg3AwVMN2/RsRcXp23SHPbwOnZM="
+        }
+      }
+    }
+  ],
+  "vendor": {
+    "qt-project.org/Presets": {
+      "checksum": "XoCMjFaUYY0/6OwYmjw7+7Sxp3A="
+    }
+  }
+}

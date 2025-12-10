@@ -1,0 +1,50 @@
+ncomp
+2
+no_comp  na_comp  npanl    icomp
+  1      upperPlot3D.dat  1       1
+ipin     impact   ishad    intf     
+  2       6       3        0             
+pdata1   pdata2   pdata3   pdata4   pdata5   pdata6   
+  2.0     1.0      1.0      1.0     3.0      3.0
+ ncut    ctype    imerd 
+  36       0       0
+ xpo     ypo      zpo      psio     theto    phio
+ 0.0     0.0      0.0      0.0      0.0      0.0
+phicd    xn1      yn1      zn1      xn2      yn2      zn2
+ 0.0     0.0      0.0      0.0      0.0      1.0      0.0
+iflg1    iflg3    iflg4
+  0       4        1
+nregion  isurf
+  1       0
+Region 1:
+inorm
+  4
+  xb       yb        zb
+  0.0      0.0       0.0
+ -60.96    0.0       0.0            
+ -60.96    0.0      -5.3333
+ -60.96    0.0       5.3333
+no_comp  na_comp  npanl    icomp
+  2      lowerPlot3D.dat  1       1
+ipin     impact   ishad    intf     
+  2       6        4        0             
+pdata1   pdata2   pdata3   pdata4   pdata5   pdata6   
+  2.0     1.0      1.0      1.0     3.0      3.0
+ ncut    ctype    imerd 
+  36       0       0
+ xpo     ypo      zpo      psio     theto    phio
+ 0.0     0.0      0.0      0.0      0.0      0.0
+phicd    xn1      yn1      zn1      xn2      yn2      zn2
+ 0.0     0.0      0.0      0.0      0.0      1.0      0.0
+iflg1    iflg3    iflg4
+  0       4        1
+nregion  isurf
+  1       0
+Region 1:
+inorm
+  4
+  xb       yb        zb
+  0.0      0.0       0.0
+ -60.96    0.0       0.0            
+ -60.96    0.0      -5.3333
+ -60.96    0.0       5.3333

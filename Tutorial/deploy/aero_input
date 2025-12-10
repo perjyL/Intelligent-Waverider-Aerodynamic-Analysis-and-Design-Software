@@ -1,0 +1,40 @@
+&freestrm
+machfs = 6.0
+pfs  = 1171.8665
+tfs  = 226.65
+nab  = 1
+ismth = 3
+igchk = 0
+/
+
+&newvis
+iflow = 2
+ilamr = 1
+iturb = 1
+itemp = 3
+twall = 800.0
+/
+
+&reference
+sref = 1.0
+mac  = 4.0 
+span = 1.0
+xcg  = 0.0,0.0,0.0
+/
+
+&ab
+alpha   = 0.0
+beta    = 0.0
+phi     = 0.0
+cdelta  = 0.0
+pitrate = 0.0
+yawrate = 0.0
+rolrate = 0.0
+/
+
+&charact
+clen = 1.0
+/
+&gfile
+ibigendn=0
+/

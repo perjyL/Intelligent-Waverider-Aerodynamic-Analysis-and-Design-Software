@@ -1,0 +1,7 @@
+/debug
+/release
+win64
+*.sln
+*.vcxproj*
+.qmake.stash
+.qmake.stash
